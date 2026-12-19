@@ -3,1030 +3,1004 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>24 Hour Forex Investment | Learn & Earn with Forex</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>24 Hours Forex Investment 📈 | Professional Joined Forex Trading</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
-            --primary: #0062ff;
-            --primary-dark: #0051d4;
-            --secondary: #00d4ff;
-            --accent: #ff6b35;
-            --success: #00c851;
-            --danger: #ff4444;
-            --warning: #ffbb33;
-            --dark: #1a1d29;
-            --darker: #151821;
-            --light: #f8f9fa;
-            --gray: #6c757d;
-            --border: #2d3340;
-            --card-bg: #242834;
+            --primary: #0062ff; --primary-dark: #004ecc; --secondary: #00d4ff;
+            --gold: #f3ba2f; --usdt: #26a17b; --accent: #ff6b35;
+            --success: #00c851; --danger: #ff4444; --warning: #ffbb33;
+            --dark: #12151f; --darker: #0b0e16; --card-bg: #1a1f2e;
+            --card-hover: #21273a; --border: #2a3145; --light: #f8f9fa; --gray: #949eb5;
         }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: var(--darker); color: var(--light); line-height: 1.6; overflow-x: hidden; }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background: var(--darker);
-            color: var(--light);
-            line-height: 1.6;
-        }
+        /* LIVE TICKER */
+        .ticker-bar { position: fixed; top: 0; left: 0; right: 0; background: #07090f; border-bottom: 1px solid var(--border); z-index: 1001; height: 32px; display: flex; align-items: center; overflow: hidden; font-size: 0.75rem; font-weight: 600; }
+        .ticker-track { display: flex; white-space: nowrap; animation: tickerMove 42s linear infinite; }
+        .ticker-track:hover { animation-play-state: paused; }
+        @keyframes tickerMove { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        .ticker-item { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0 1.2rem; color: var(--light); }
+        .ticker-item i { color: var(--gold); font-size: 0.4rem; }
+        .up { color: var(--success); } .down { color: var(--danger); }
+        .live-dot { width: 7px; height: 7px; background: var(--success); border-radius: 50%; display: inline-block; margin-right: 4px; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
+        /* HEADER */
+        .header { position: fixed; top: 32px; left: 0; right: 0; background: rgba(11,14,22,0.95); backdrop-filter: blur(14px); z-index: 1000; border-bottom: 1px solid rgba(42,49,69,0.7); }
+        .nav-container { display: flex; align-items: center; justify-content: space-between; padding: 0.65rem 1rem; max-width: 1400px; margin: 0 auto; gap: 0.5rem; }
+        .logo { display: flex; align-items: center; gap: 0.5rem; font-size: 1.05rem; font-weight: 800; color: var(--light); text-decoration: none; font-family: 'Space Grotesk', sans-serif; line-height: 1.15; }
+        .logo-icon { width: 34px; height: 34px; border-radius: 9px; background: linear-gradient(135deg, var(--gold), #ff9900); display: flex; align-items: center; justify-content: center; color: #111; font-size: 1rem; flex-shrink: 0; }
+        .logo-pro { color: var(--gold); }
+        .nav-menu { display: flex; gap: 1.4rem; align-items: center; }
+        .nav-link { color: var(--gray); text-decoration: none; font-weight: 600; font-size: 0.88rem; transition: color 0.3s; cursor: pointer; }
+        .nav-link:hover, .nav-link.active { color: var(--gold); }
 
-        .header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(26, 29, 41, 0.95);
-            backdrop-filter: blur(10px);
-            z-index: 1000;
-            border-bottom: 1px solid var(--border);
-        }
+        .btn-primary { background: linear-gradient(135deg, var(--primary), #0088ff); color: white; border: none; padding: 0.75rem 1.4rem; border-radius: 10px; font-weight: 700; cursor: pointer; transition: all 0.25s; display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; font-size: 0.88rem; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,98,255,0.4); }
+        .btn-gold { background: linear-gradient(135deg, #f3ba2f, #ff9800); color: #0b0e16; }
+        .btn-gold:hover { box-shadow: 0 8px 20px rgba(243,186,47,0.4); }
 
-        .nav-container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1rem 2rem;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
+        /* PANEL SYSTEM */
+        .main-workspace { padding-top: 155px; padding-bottom: 50px; min-height: 100vh; }
+        .step-pills { display: flex; justify-content: center; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.6rem; }
+        .step-pill { padding: 0.48rem 0.95rem; border-radius: 30px; background: var(--card-bg); border: 1px solid var(--border); color: var(--gray); font-size: 0.78rem; font-weight: 600; cursor: pointer; transition: all 0.25s; display: flex; align-items: center; gap: 0.35rem; }
+        .step-pill:hover { border-color: var(--gold); color: var(--light); }
+        .step-pill.active { background: linear-gradient(135deg, var(--gold), #ff9800); color: #0b0e16; border-color: transparent; }
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--light);
-        }
+        .panel { display: none; background: linear-gradient(160deg, #171c2b 0%, #10131e 100%); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; box-shadow: 0 20px 60px rgba(0,0,0,0.45); animation: fadePanel 0.3s ease; }
+        .panel.active { display: block; }
+        @keyframes fadePanel { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 
-        .logo i {
-            color: var(--primary);
-        }
+        .panel-header { text-align: center; margin-bottom: 1.6rem; }
+        .section-tag { display: inline-block; color: var(--gold); font-weight: 700; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 1.3px; margin-bottom: 0.35rem; }
+        .panel-header h2 { font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 700; margin-bottom: 0.45rem; line-height: 1.2; }
+        .panel-header p { color: var(--gray); max-width: 620px; margin: 0 auto; font-size: 0.93rem; }
 
-        .logo-pro {
-            color: var(--secondary);
-            background: linear-gradient(45deg, var(--secondary), var(--primary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+        .panel-footer-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 2rem; padding-top: 1.3rem; border-top: 1px solid var(--border); gap: 0.8rem; }
+        .nav-step-btn { background: #111521; color: var(--light); border: 1px solid var(--border); padding: 0.65rem 1.1rem; border-radius: 10px; font-weight: 700; font-size: 0.82rem; cursor: pointer; display: inline-flex; align-items: center; gap: 0.4rem; transition: 0.25s; }
+        .nav-step-btn:hover:not(:disabled) { border-color: var(--gold); color: var(--gold); }
+        .nav-step-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+        .step-counter { color: var(--gray); font-size: 0.8rem; font-weight: 600; }
 
-        .nav-menu {
-            display: flex;
-            gap: 2rem;
-            align-items: center;
-        }
+        /* HERO */
+        .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 2.2rem; align-items: center; }
+        .hero-badge { background: rgba(243,186,47,0.12); color: var(--gold); padding: 0.35rem 0.85rem; border-radius: 30px; font-size: 0.75rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; border: 1px solid rgba(243,186,47,0.35); }
+        .hero-title { font-family: 'Space Grotesk', sans-serif; font-size: 2.4rem; font-weight: 700; line-height: 1.15; margin-bottom: 0.9rem; }
+        .gradient-text { background: linear-gradient(45deg, #f3ba2f, #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-description { color: var(--gray); font-size: 0.97rem; margin-bottom: 1.3rem; }
+        .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.7rem; margin-bottom: 1.5rem; padding: 0.9rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+        .stat-number { font-family: 'Space Grotesk', sans-serif; font-size: 1.45rem; font-weight: 700; color: var(--gold); }
+        .stat-label { font-size: 0.7rem; color: var(--gray); text-transform: uppercase; }
 
-        .nav-link {
-            color: var(--light);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s;
+        /* ===== PROMO VIDEO SHOWCASE ===== */
+        .promo-video-card {
+            background: #0e111a;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.55);
             position: relative;
         }
-
-        .nav-link:hover, .nav-link.active {
-            color: var(--secondary);
-        }
-
-        .nav-link.active::after {
+        .promo-video-card::before {
             content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
+            position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--secondary), var(--gold));
+            z-index: 3;
+        }
+        .video-topbar {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 0.7rem 1rem;
+            background: #090b12;
+            border-bottom: 1px solid var(--border);
+        }
+        .video-topbar-left {
+            display: flex; align-items: center; gap: 0.45rem;
+            font-size: 0.74rem; font-weight: 800; color: var(--gold);
+            letter-spacing: 0.7px; text-transform: uppercase;
+        }
+        .video-topbar-right {
+            font-size: 0.7rem; color: var(--gray); font-weight: 600;
+        }
+
+        .video-stage {
+            position: relative;
             width: 100%;
-            height: 2px;
-            background: var(--secondary);
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: white;
-            border: none;
-            padding: 1rem 2rem;
-            border-radius: 8px;
-            font-weight: 600;
-            cursor: pointer;
-            transition: all 0.3s;
+            aspect-ratio: 16 / 10;
+            background: #05070c;
+            overflow: hidden;
             display: flex;
             align-items: center;
-            gap: 0.5rem;
+            justify-content: center;
         }
 
-        .btn-primary:hover {
-            background: var(--primary-dark);
-            transform: translateY(-2px);
+        /* Real video element if URL is supplied */
+        .video-stage video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
         }
 
-        .hero {
-            background: linear-gradient(135deg, var(--dark) 0%, var(--darker) 100%);
-            padding: 120px 0 80px;
-            min-height: 100vh;
+        /* Animated built-in promo ad presentation (works even with no video URL) */
+        .ad-scene {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 20% 20%, rgba(243,186,47,0.2), transparent 45%),
+                        radial-gradient(circle at 85% 75%, rgba(0,212,255,0.22), transparent 45%),
+                        linear-gradient(135deg, #0d1322 0%, #070a12 100%);
             display: flex;
+            flex-direction: column;
             align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 1.4rem;
+            overflow: hidden;
         }
-
-        .hero-container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
+        .ad-scene::before {
+            content: '';
+            position: absolute; inset: -40%;
+            background: conic-gradient(from 0deg, transparent, rgba(243,186,47,0.08), transparent, rgba(0,212,255,0.08), transparent);
+            animation: rotateGlow 14s linear infinite;
         }
+        @keyframes rotateGlow { to { transform: rotate(360deg); } }
 
-        .hero-badge {
-            background: rgba(0, 212, 255, 0.1);
-            color: var(--secondary);
-            padding: 0.5rem 1rem;
+        .ad-badge {
+            position: relative; z-index: 2;
+            background: rgba(243,186,47,0.14);
+            border: 1px solid rgba(243,186,47,0.4);
+            color: var(--gold);
+            font-size: 0.7rem;
+            font-weight: 800;
+            padding: 0.28rem 0.75rem;
             border-radius: 20px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            display: inline-block;
-            margin-bottom: 1.5rem;
-            border: 1px solid rgba(0, 212, 255, 0.2);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.85rem;
         }
-
-        .hero-title {
-            font-size: 3rem;
+        .ad-headline {
+            position: relative; z-index: 2;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.75rem;
             font-weight: 700;
-            line-height: 1.1;
-            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            margin-bottom: 0.55rem;
+            color: var(--light);
         }
-
-        .gradient-text {
-            background: linear-gradient(45deg, var(--secondary), var(--primary));
+        .ad-headline span {
+            background: linear-gradient(45deg, #f3ba2f, #00d4ff);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
-
-        .hero-description {
-            font-size: 1.1rem;
-            color: var(--gray);
-            margin-bottom: 2rem;
-            line-height: 1.6;
-        }
-
-        .hero-stats {
-            display: flex;
-            gap: 2rem;
-            margin-bottom: 2rem;
-        }
-
-        .stat {
-            text-align: center;
-        }
-
-        .stat-number {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--secondary);
-        }
-
-        .stat-label {
-            font-size: 0.875rem;
-            color: var(--gray);
-        }
-
-        .trading-card {
-            background: var(--card-bg);
-            border-radius: 16px;
-            padding: 1.5rem;
-            border: 1px solid var(--border);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
-        }
-
-        .card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1.5rem;
-        }
-
-        .live-indicator {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--success);
-            font-weight: 600;
-            font-size: 0.875rem;
-        }
-
-        .pulse {
-            width: 8px;
-            height: 8px;
-            background: var(--success);
-            border-radius: 50%;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0% { opacity: 1; }
-            50% { opacity: 0.5; }
-            100% { opacity: 1; }
-        }
-
-        .profit-badge {
-            background: var(--success);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 12px;
-            font-size: 0.875rem;
-            font-weight: 600;
-        }
-
-        .chart-placeholder {
-            background: var(--dark);
-            height: 200px;
-            border-radius: 8px;
-            margin-bottom: 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--gray);
-            border: 1px solid var(--border);
-            flex-direction: column;
-        }
-
-        .current-trades {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .trade {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.75rem;
-            background: var(--dark);
-            border-radius: 8px;
-            transition: all 0.3s;
-            border: 1px solid var(--border);
-        }
-
-        .trade.active {
-            border-left: 3px solid var(--success);
-        }
-
-        section {
-            padding: 80px 0;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 3rem;
-        }
-
-        .section-header h2 {
-            font-size: 2.5rem;
-            font-weight: 700;
+        .ad-sub {
+            position: relative; z-index: 2;
+            font-size: 0.85rem;
+            color: #c7d0e2;
+            max-width: 340px;
             margin-bottom: 1rem;
+        }
+        .ad-ticker-strip {
+            position: relative; z-index: 2;
+            display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center;
+            margin-bottom: 0.9rem;
+        }
+        .ad-chip {
+            background: rgba(15, 20, 32, 0.85);
+            border: 1px solid var(--border);
+            padding: 0.28rem 0.65rem;
+            border-radius: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
             color: var(--light);
         }
+        .ad-chip strong { color: var(--success); }
 
-        .features-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .feature-card {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            text-align: center;
-            transition: transform 0.3s;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .feature-icon {
-            width: 70px;
-            height: 70px;
-            background: linear-gradient(45deg, var(--primary), var(--secondary));
-            border-radius: 50%;
+        /* Play overlay button */
+        .video-play-overlay {
+            position: absolute; inset: 0;
+            background: rgba(5, 7, 12, 0.42);
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 1.5rem;
+            cursor: pointer;
+            z-index: 5;
+            transition: background 0.25s;
         }
-
-        .feature-icon i {
-            font-size: 1.8rem;
-            color: white;
-        }
-
-        .testimonials-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-            margin-bottom: 4rem;
-        }
-
-        .testimonial-card {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            transition: transform 0.3s;
-        }
-
-        .testimonial-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .testimonial-header {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .avatar {
-            width: 60px;
-            height: 60px;
+        .video-play-overlay:hover { background: rgba(5, 7, 12, 0.25); }
+        .play-circle {
+            width: 68px; height: 68px;
             border-radius: 50%;
-            background: var(--primary);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-weight: bold;
-            font-size: 1.2rem;
-        }
-
-        .trust-indicators {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 2rem;
-            text-align: center;
-        }
-
-        .trust-item .number {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: var(--secondary);
-            margin-bottom: 0.5rem;
-        }
-
-        .cta {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-            color: white;
-            text-align: center;
-            padding: 80px 0;
-        }
-
-        .footer {
-            background: var(--dark);
-            padding: 60px 0 20px;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-
-        /* Education Section Styles */
-        .education-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-
-        .education-card {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            transition: transform 0.3s;
-        }
-
-        .education-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .step-number {
-            width: 40px;
-            height: 40px;
-            background: var(--primary);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: bold;
-            margin-bottom: 1rem;
-        }
-
-        .benefit-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1rem;
-            padding: 1rem;
-            background: var(--dark);
-            border-radius: 8px;
-            border-left: 4px solid var(--success);
-        }
-
-        /* Investment Packages */
-        .investment-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .investment-card {
-            background: var(--card-bg);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            text-align: center;
-            transition: all 0.3s;
-            position: relative;
-        }
-
-        .investment-card.featured {
-            border-color: var(--accent);
-            transform: scale(1.05);
-        }
-
-        .investment-card.featured::before {
-            content: 'MOST POPULAR';
-            position: absolute;
-            top: -10px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--accent);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 0.75rem;
-            font-weight: 600;
-        }
-
-        .investment-amount {
+            background: linear-gradient(135deg, var(--gold), #ff9800);
+            color: #0b0e16;
+            display: flex; align-items: center; justify-content: center;
             font-size: 1.5rem;
+            box-shadow: 0 0 0 8px rgba(243,186,47,0.22), 0 12px 30px rgba(0,0,0,0.5);
+            animation: playPulse 2s infinite;
+            transition: transform 0.2s;
+        }
+        .video-play-overlay:hover .play-circle { transform: scale(1.08); }
+        @keyframes playPulse {
+            0% { box-shadow: 0 0 0 0 rgba(243,186,47,0.45), 0 12px 30px rgba(0,0,0,0.5); }
+            70% { box-shadow: 0 0 0 18px rgba(243,186,47,0), 0 12px 30px rgba(0,0,0,0.5); }
+            100% { box-shadow: 0 0 0 0 rgba(243,186,47,0), 0 12px 30px rgba(0,0,0,0.5); }
+        }
+        .play-caption {
+            margin-top: 0.75rem;
+            background: rgba(7, 9, 15, 0.85);
+            border: 1px solid var(--border);
+            padding: 0.35rem 0.85rem;
+            border-radius: 20px;
+            font-size: 0.76rem;
             font-weight: 700;
-            color: var(--secondary);
-            margin-bottom: 0.5rem;
+            color: var(--light);
+            letter-spacing: 0.4px;
         }
 
-        .investment-income {
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--success);
-            margin: 1rem 0;
-        }
-
-        .investment-details {
-            text-align: left;
-            margin: 1.5rem 0;
-        }
-
-        .investment-detail {
+        .video-bottom-bar {
             display: flex;
             justify-content: space-between;
-            padding: 0.5rem 0;
-            border-bottom: 1px solid var(--border);
+            align-items: center;
+            padding: 0.8rem 1rem;
+            background: #090b12;
+            border-top: 1px solid var(--border);
+            gap: 0.6rem;
         }
-
-        .commission-note {
-            background: rgba(255, 107, 53, 0.1);
-            border: 1px solid var(--accent);
-            padding: 1rem;
-            border-radius: 8px;
-            margin-top: 1rem;
-            font-size: 0.9rem;
+        .video-promo-text {
+            font-size: 0.76rem;
+            color: var(--gray);
         }
+        .video-promo-text strong { color: var(--gold); }
 
-        .ratio-badge {
-            background: var(--primary);
-            color: white;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin: 1rem 0;
-            display: inline-block;
+        .trade { display: flex; justify-content: space-between; padding: 0.5rem 0.7rem; background: #141926; border-radius: 8px; border: 1px solid var(--border); font-size: 0.8rem; margin-bottom: 0.4rem; gap: 0.4rem; }
+
+        /* PACKAGES */
+        .investment-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem; }
+        .investment-card { background: var(--card-bg); padding: 1.4rem 1.1rem; border-radius: 16px; border: 1px solid var(--border); text-align: center; transition: 0.3s; position: relative; display: flex; flex-direction: column; justify-content: space-between; }
+        .investment-card:hover { transform: translateY(-5px); border-color: var(--gold); }
+        .investment-card.featured { border: 2px solid var(--gold); background: linear-gradient(170deg, #23273a 0%, #161a28 100%); }
+        .investment-card.featured::before { content: '⭐ POPULAR'; position: absolute; top: -11px; left: 50%; transform: translateX(-50%); background: linear-gradient(90deg, #f3ba2f, #ff9800); color: #0b0e16; padding: 0.18rem 0.7rem; border-radius: 20px; font-size: 0.65rem; font-weight: 800; white-space: nowrap; }
+        .investment-amount { font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--light); }
+        .investment-kes { color: var(--gray); font-size: 0.78rem; margin-bottom: 0.4rem; }
+        .ratio-badge { background: rgba(0,212,255,0.12); color: var(--secondary); border: 1px solid rgba(0,212,255,0.3); padding: 0.2rem 0.7rem; border-radius: 20px; font-size: 0.72rem; font-weight: 700; display: inline-block; margin: 0.2rem 0; }
+        .investment-income { font-family: 'Space Grotesk', sans-serif; font-size: 1.45rem; font-weight: 700; color: var(--success); margin: 0.25rem 0 0.05rem; }
+        .investment-details { text-align: left; margin: 0.8rem 0 1rem; background: #111521; border-radius: 9px; padding: 0.6rem 0.75rem; border: 1px solid var(--border); font-size: 0.79rem; }
+        .investment-detail { display: flex; justify-content: space-between; padding: 0.26rem 0; border-bottom: 1px solid rgba(42,49,69,0.6); }
+        .investment-detail:last-child { border-bottom: none; }
+        .commission-note { background: rgba(243,186,47,0.08); border: 1px solid rgba(243,186,47,0.35); padding: 1.1rem; border-radius: 12px; margin-top: 1.6rem; font-size: 0.86rem; }
+
+        /* MARKET PANEL */
+        .market-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 0.9rem; margin-bottom: 1.4rem; }
+        .market-card { background: #0e111a; border: 1px solid var(--border); border-radius: 12px; padding: 0.95rem; }
+        .market-pair { font-weight: 700; font-size: 0.86rem; margin-bottom: 0.25rem; display: flex; justify-content: space-between; align-items: center; }
+        .market-price { font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 700; margin-bottom: 0.15rem; }
+        .market-change { font-size: 0.78rem; font-weight: 700; }
+        .market-meta { margin-top: 0.45rem; font-size: 0.68rem; color: var(--gray); display: flex; justify-content: space-between; }
+
+        /* FUNDAMENTALS */
+        .fund-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.1rem; margin-top: 1.2rem; }
+        .fund-card { background: #0e111a; border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; }
+        .fund-card h3 { font-size: 1rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.45rem; }
+        .fund-card h3 i { color: var(--gold); }
+        .fund-card p { color: var(--gray); font-size: 0.85rem; line-height: 1.55; }
+        .fund-tag { display: inline-block; padding: 0.18rem 0.55rem; border-radius: 6px; font-size: 0.7rem; font-weight: 700; margin-top: 0.6rem; }
+        .fund-tag.bullish { background: rgba(0,200,81,0.12); color: var(--success); border: 1px solid rgba(0,200,81,0.3); }
+        .fund-tag.bearish { background: rgba(255,68,68,0.12); color: var(--danger); border: 1px solid rgba(255,68,68,0.3); }
+        .fund-tag.neutral { background: rgba(255,187,51,0.12); color: var(--warning); border: 1px solid rgba(255,187,51,0.3); }
+
+        /* ACADEMY */
+        .education-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.2rem; }
+        .education-card { background: var(--card-bg); padding: 1.4rem; border-radius: 14px; border: 1px solid var(--border); }
+        .step-number { width: 34px; height: 34px; background: linear-gradient(135deg, var(--gold), var(--accent)); color: #0b0e16; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-weight: 800; margin-bottom: 0.75rem; }
+        .education-card h3 { margin-bottom: 0.45rem; font-size: 1.05rem; }
+        .education-card p { color: var(--gray); font-size: 0.85rem; }
+        .term-pill { display: inline-block; background: #111521; border: 1px solid var(--border); padding: 0.18rem 0.55rem; border-radius: 6px; font-size: 0.72rem; color: var(--secondary); margin: 0.2rem 0.2rem 0 0; font-weight: 600; }
+
+        /* REVIEWS */
+        .marquee-wrapper { position: relative; width: 100%; overflow: hidden; padding: 0.6rem 0; mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent); }
+        .marquee-track { display: flex; gap: 1.1rem; width: max-content; animation: marqueeScroll 36s linear infinite; }
+        .marquee-track.reverse { animation: marqueeScrollReverse 40s linear infinite; margin-top: 0.9rem; }
+        .marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
+        @keyframes marqueeScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+        @keyframes marqueeScrollReverse { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+        .testimonial-card { width: 300px; flex-shrink: 0; background: var(--card-bg); padding: 1.2rem; border-radius: 14px; border: 1px solid var(--border); transition: 0.3s; }
+        .testimonial-card:hover { border-color: var(--gold); transform: scale(1.02); }
+        .testimonial-header { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.65rem; }
+        .avatar { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 0.85rem; flex-shrink: 0; }
+        .user-info h4 { font-size: 0.88rem; }
+        .user-info p { font-size: 0.72rem; color: var(--gray); }
+        .stars { color: var(--gold); font-size: 0.78rem; margin-bottom: 0.35rem; }
+        .payout-tag { display: inline-block; margin-top: 0.65rem; padding: 0.24rem 0.6rem; border-radius: 7px; background: rgba(0,200,81,0.12); border: 1px solid rgba(0,200,81,0.35); color: var(--success); font-weight: 700; font-size: 0.74rem; }
+        .trust-indicators { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.9rem; text-align: center; margin-top: 1.5rem; background: #0e111a; padding: 1.2rem; border-radius: 14px; border: 1px solid var(--border); }
+        .trust-item .number { font-family: 'Space Grotesk', sans-serif; font-size: 1.6rem; font-weight: 700; color: var(--gold); }
+        .trust-item .label { color: var(--gray); font-size: 0.76rem; }
+
+        .footer { background: #07090f; padding: 30px 0; border-top: 1px solid var(--border); text-align: center; color: var(--gray); font-size: 0.82rem; }
+
+        /* MODAL */
+        .modal-overlay { position: fixed; inset: 0; background: rgba(5,7,12,0.85); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; z-index: 2000; padding: 0.8rem; }
+        .modal-overlay.active { display: flex; }
+        .payment-modal { background: #151926; border: 1px solid var(--border); border-radius: 18px; max-width: 480px; width: 100%; padding: 1.6rem; box-shadow: 0 30px 70px rgba(0,0,0,0.75); position: relative; max-height: 92vh; overflow-y: auto; }
+        .modal-close { position: absolute; top: 0.8rem; right: 0.8rem; background: #0e111a; border: 1px solid var(--border); color: var(--gray); width: 30px; height: 30px; border-radius: 50%; font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+        .modal-title { font-family: 'Space Grotesk', sans-serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 0.15rem; display: flex; align-items: center; gap: 0.45rem; }
+        .modal-title i { color: var(--usdt); }
+        .modal-subtitle { color: var(--gray); font-size: 0.82rem; margin-bottom: 0.9rem; }
+        .plan-selector { margin-bottom: 0.9rem; }
+        .plan-selector label { display: block; font-size: 0.74rem; color: var(--gray); margin-bottom: 0.3rem; font-weight: 600; text-transform: uppercase; }
+        .plan-selector select { width: 100%; padding: 0.75rem 0.85rem; background: #0e111a; border: 1px solid var(--border); border-radius: 10px; color: var(--light); font-size: 0.9rem; font-weight: 600; }
+        .payment-summary { background: #0e111a; border: 1px solid var(--border); border-radius: 12px; padding: 0.75rem 0.9rem; margin-bottom: 0.9rem; }
+        .summary-row { display: flex; justify-content: space-between; padding: 0.25rem 0; font-size: 0.84rem; }
+        .summary-row span:first-child { color: var(--gray); }
+        .summary-row span:last-child { font-weight: 700; }
+        .summary-row.profit span:last-child { color: var(--success); }
+
+        .usdt-card { background: #ffffff; color: #111; border-radius: 14px; padding: 0.9rem; text-align: center; margin-bottom: 0.9rem; }
+        .usdt-card-title { font-weight: 800; font-size: 0.95rem; color: #1e2329; margin-bottom: 0.5rem; }
+        .usdt-qr-wrap { display: flex; justify-content: center; margin-bottom: 0.6rem; }
+        .usdt-qr-wrap img { width: 140px; height: 140px; border-radius: 10px; border: 1px solid #eaecef; }
+        .usdt-info-row { display: flex; justify-content: space-between; align-items: center; padding: 0.35rem 0; border-top: 1px solid #f0f1f3; text-align: left; }
+        .usdt-info-label { color: #707a8a; font-size: 0.78rem; }
+        .usdt-info-val { font-weight: 700; color: #1e2329; font-size: 0.8rem; }
+        .wallet-box { display: flex; align-items: center; justify-content: space-between; gap: 0.45rem; background: #0e111a; border: 1px solid var(--usdt); border-radius: 10px; padding: 0.65rem 0.8rem; font-family: monospace; font-size: 0.74rem; word-break: break-all; color: var(--secondary); margin-bottom: 0.8rem; }
+        .copy-btn { background: var(--usdt); color: white; border: none; border-radius: 7px; padding: 0.38rem 0.65rem; cursor: pointer; font-size: 0.72rem; font-weight: 700; flex-shrink: 0; }
+        .usdt-network-warning { background: rgba(255,187,51,0.1); border: 1px solid var(--warning); border-radius: 10px; padding: 0.6rem 0.75rem; font-size: 0.76rem; color: var(--warning); margin-bottom: 0.9rem; display: flex; gap: 0.45rem; }
+        .tx-wrap { margin-bottom: 0.9rem; }
+        .tx-wrap label { display: block; font-size: 0.74rem; color: var(--gray); margin-bottom: 0.3rem; font-weight: 600; text-transform: uppercase; }
+        .tx-wrap input { width: 100%; padding: 0.75rem 0.85rem; background: #0e111a; border: 1px solid var(--border); border-radius: 10px; color: var(--light); font-size: 0.82rem; font-family: monospace; }
+        .tx-hint { font-size: 0.72rem; color: var(--gray); margin-top: 0.3rem; }
+        .tx-hint a { color: var(--secondary); }
+        .verify-status { margin-top: 0.45rem; font-size: 0.78rem; display: none; padding: 0.5rem 0.65rem; border-radius: 8px; }
+        .modal-actions { display: flex; gap: 0.6rem; }
+        .modal-actions button { flex: 1; padding: 0.8rem; border-radius: 10px; font-weight: 700; cursor: pointer; border: none; font-size: 0.88rem; display: flex; align-items: center; justify-content: center; gap: 0.35rem; }
+        .btn-cancel { background: #0e111a; color: var(--light); border: 1px solid var(--border); }
+        .btn-confirm { background: var(--primary); color: white; }
+        .btn-confirm:disabled { opacity: 0.6; cursor: not-allowed; }
+        .success-message { text-align: center; padding: 0.8rem 0; }
+        .success-message i { font-size: 2.8rem; color: var(--success); margin-bottom: 0.7rem; }
+        .success-message p { color: var(--gray); font-size: 0.86rem; margin-top: 0.45rem; }
+
+        @media (max-width: 900px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .nav-menu { display: none; }
+            .panel { padding: 1.25rem; }
         }
-
-        @media (max-width: 768px) {
-            .hero-container {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .hero-title {
-                font-size: 2.2rem;
-            }
-            .footer-content {
-                grid-template-columns: 1fr;
-            }
-            .nav-menu {
-                display: none;
-            }
-            .investment-card.featured {
-                transform: scale(1);
-            }
+        @media (max-width: 600px) {
+            .main-workspace { padding-top: 140px; }
+            .hero-title { font-size: 1.85rem; }
+            .panel-header h2 { font-size: 1.55rem; }
+            .hero-stats { grid-template-columns: repeat(2, 1fr); }
+            .modal-actions { flex-direction: column; }
+            .nav-container { padding: 0.6rem 0.8rem; }
+            .logo { font-size: 0.92rem; }
+            .logo-icon { width: 30px; height: 30px; font-size: 0.9rem; }
+            .btn-primary { padding: 0.6rem 0.9rem; font-size: 0.8rem; }
+            .trade { flex-wrap: wrap; gap: 0.25rem; }
+            .ad-headline { font-size: 1.4rem; }
         }
     </style>
 </head>
 <body>
-    <!-- Header & Navigation -->
+
+    <div class="ticker-bar">
+        <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+
     <header class="header">
         <nav class="nav">
             <div class="nav-container">
-                <div class="nav-logo">
-                    <div class="logo">
-                        <i class="fas fa-clock"></i>
-                        <span>24Hour<span class="logo-pro">Forex</span></span>
-                    </div>
-                </div>
+                <a href="#" class="logo" onclick="showPanel(0); return false;">
+                    <div class="logo-icon"><i class="fas fa-chart-line"></i></div>
+                    <span>24 Hours <span class="logo-pro">Forex Investment 📈</span></span>
+                </a>
                 <div class="nav-menu">
-                    <a href="#home" class="nav-link active">Home</a>
-                    <a href="#investment" class="nav-link">Investment Plans</a>
-                    <a href="#education" class="nav-link">Learn Forex</a>
-                    <a href="#success" class="nav-link">Success Stories</a>
-                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                    <a class="nav-link active" onclick="showPanel(0)">Overview</a>
+                    <a class="nav-link" onclick="showPanel(1)">Packages</a>
+                    <a class="nav-link" onclick="showPanel(2)">Academy</a>
+                    <a class="nav-link" onclick="showPanel(3)">Live Market</a>
+                    <a class="nav-link" onclick="showPanel(4)">Reviews</a>
                 </div>
                 <div class="nav-actions">
-                    <button class="btn-primary">Start Investing</button>
+                    <button class="btn-primary btn-gold" onclick="openModal('30')">
+                        <i class="fas fa-rocket"></i> Invest Now
+                    </button>
                 </div>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span>JOINED FOREX INVESTMENT • 1:5 RETURN RATIO</span>
-                </div>
-                <h1 class="hero-title">
-                    Invest With Experts & 
-                    <span class="gradient-text">Earn 5x Returns</span> 
-                </h1>
-                <p class="hero-description">
-                    <strong>Here we do joined forex investment.</strong> You invest with us by sending your investment amount, we trade for you professionally, then send back your profit within 24 hours. No experience needed!
-                </p>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <div class="stat-number">1:5</div>
-                        <div class="stat-label">Return Ratio</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">24hrs</div>
-                        <div class="stat-label">Trading Cycle</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-number">94%</div>
-                        <div class="stat-label">Success Rate</div>
-                    </div>
-                </div>
-                <div class="hero-actions">
-                    <button class="btn-primary">
-                        <i class="fas fa-chart-line"></i>
-                        View Investment Plans
-                    </button>
-                </div>
-            </div>
-            
-            <div class="hero-visual">
-                <div class="trading-card">
-                    <div class="card-header">
-                        <div class="live-indicator">
-                            <span class="pulse"></span>
-                            LIVE 24/7 TRADING
-                        </div>
-                        <div class="profit-badge">
-                            1:5 Returns
-                        </div>
-                    </div>
-                    <div class="chart-placeholder">
-                        <i class="fas fa-money-bill-wave" style="font-size: 3rem; opacity: 0.5;"></i>
-                        <div style="margin-top: 1rem;">1:5 Return Ratio in 24 Hours</div>
-                        <div class="ratio-badge">Invest 1 → Get 5 Back</div>
-                    </div>
-                    <div class="current-trades">
-                        <div class="trade active">
-                            <span class="pair">Minimum Investment</span>
-                            <span style="color: var(--success); font-weight: 600;">$25</span>
-                            <span style="color: var(--success); font-weight: 600;">3,231 KES</span>
-                        </div>
-                        <div class="trade">
-                            <span class="pair">Maximum Investment</span>
-                            <span style="color: var(--success); font-weight: 600;">$2,700</span>
-                            <span style="color: var(--success); font-weight: 600;">350,000 KES</span>
-                        </div>
-                        <div class="trade">
-                            <span class="pair">Service Fee</span>
-                            <span style="color: var(--accent); font-weight: 600;">3:10 Ratio</span>
-                            <span style="color: var(--accent); font-weight: 600;">Of Profit Only</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Investment Packages Section -->
-    <section id="investment" class="features">
+    <main class="main-workspace">
         <div class="container">
-            <div class="section-header">
-                <h2>Investment Packages</h2>
-                <p>Choose your investment plan and get 1:5 returns in 24 hours</p>
-            </div>
-            
-            <div class="investment-grid">
-                <div class="investment-card">
-                    <div class="investment-amount">$25 = 3,231.00 KES</div>
-                    <div class="ratio-badge">1:5 Return Ratio</div>
-                    <div class="investment-income">$125 = 16,155.00 KES</div>
-                    <div class="investment-details">
-                        <div class="investment-detail">
-                            <span>You Invest:</span>
-                            <span>$25 (3,231 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>We Return:</span>
-                            <span style="color: var(--success);">$125 (16,155 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Your Net Profit:</span>
-                            <span style="color: var(--success);">$100 (12,924 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Return Ratio:</span>
-                            <span style="color: var(--secondary); font-weight: 600;">1:5</span>
-                        </div>
-                    </div>
-                    <button class="btn-primary" style="width: 100%;">
-                        <i class="fas fa-check"></i>
-                        Invest $25
-                    </button>
-                </div>
-
-                <div class="investment-card featured">
-                    <div class="investment-amount">$30 = 3,877.00 KES</div>
-                    <div class="ratio-badge">1:5 Return Ratio</div>
-                    <div class="investment-income">$150 = 19,386.00 KES</div>
-                    <div class="investment-details">
-                        <div class="investment-detail">
-                            <span>You Invest:</span>
-                            <span>$30 (3,877 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>We Return:</span>
-                            <span style="color: var(--success);">$150 (19,386 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Your Net Profit:</span>
-                            <span style="color: var(--success);">$120 (15,509 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Return Ratio:</span>
-                            <span style="color: var(--secondary); font-weight: 600;">1:5</span>
-                        </div>
-                    </div>
-                    <button class="btn-primary" style="width: 100%; background: var(--accent);">
-                        <i class="fas fa-crown"></i>
-                        Invest $30
-                    </button>
-                </div>
-
-                <div class="investment-card">
-                    <div class="investment-amount">$100 = 12,924.00 KES</div>
-                    <div class="ratio-badge">1:5 Return Ratio</div>
-                    <div class="investment-income">$500 = 64,620.00 KES</div>
-                    <div class="investment-details">
-                        <div class="investment-detail">
-                            <span>You Invest:</span>
-                            <span>$100 (12,924 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>We Return:</span>
-                            <span style="color: var(--success);">$500 (64,620 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Your Net Profit:</span>
-                            <span style="color: var(--success);">$400 (51,696 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Return Ratio:</span>
-                            <span style="color: var(--secondary); font-weight: 600;">1:5</span>
-                        </div>
-                    </div>
-                    <button class="btn-primary" style="width: 100%;">
-                        <i class="fas fa-rocket"></i>
-                        Invest $100
-                    </button>
-                </div>
-
-                <div class="investment-card">
-                    <div class="investment-amount">$200 = 25,848.00 KES</div>
-                    <div class="ratio-badge">1:5 Return Ratio</div>
-                    <div class="investment-income">$1,000 = 129,240.00 KES</div>
-                    <div class="investment-details">
-                        <div class="investment-detail">
-                            <span>You Invest:</span>
-                            <span>$200 (25,848 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>We Return:</span>
-                            <span style="color: var(--success);">$1,000 (129,240 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Your Net Profit:</span>
-                            <span style="color: var(--success);">$800 (103,392 KES)</span>
-                        </div>
-                        <div class="investment-detail">
-                            <span>Return Ratio:</span>
-                            <span style="color: var(--secondary); font-weight: 600;">1:5</span>
-                        </div>
-                    </div>
-                    <button class="btn-primary" style="width: 100%;">
-                        <i class="fas fa-gem"></i>
-                        Invest $200
-                    </button>
-                </div>
+            <div class="step-pills" id="stepPills">
+                <div class="step-pill active" onclick="showPanel(0)"><i class="fas fa-house"></i> 1. Overview</div>
+                <div class="step-pill" onclick="showPanel(1)"><i class="fas fa-layer-group"></i> 2. Packages</div>
+                <div class="step-pill" onclick="showPanel(2)"><i class="fas fa-graduation-cap"></i> 3. Academy</div>
+                <div class="step-pill" onclick="showPanel(3)"><i class="fas fa-signal"></i> 4. Live Market</div>
+                <div class="step-pill" onclick="showPanel(4)"><i class="fas fa-star"></i> 5. Reviews</div>
             </div>
 
-            <div class="commission-note">
-                <h4 style="color: var(--accent); margin-bottom: 0.5rem;">💹 Investment Terms:</h4>
-                <p><strong>Service Fee: 3:10 ratio of your profit</strong> (You pay us only 3 parts out of every 10 parts profit made)</p>
-                <p style="margin-top: 0.5rem;"><strong>When the trade is due, you are required to be ready for reinvestment.</strong></p>
-                <p style="margin-top: 0.5rem; color: var(--warning);"><strong>MAXIMUM AMOUNT TO INVEST IS 350,000 KES</strong></p>
-                <p style="margin-top: 0.5rem;"><strong>All investments follow 1:5 return ratio across all packages</strong></p>
-            </div>
+            <!-- PANEL 0: OVERVIEW -->
+            <section class="panel active" id="panel-0">
+                <div class="hero-grid">
+                    <div>
+                        <div class="hero-badge"><i class="fas fa-circle-check"></i> 24 HOURS FOREX INVESTMENT 📈 • 1:5 RETURN RATIO</div>
+                        <h1 class="hero-title">Invest With Experts & <span class="gradient-text">Earn 5x Returns</span> in 24 Hours</h1>
+                        <p class="hero-description"><strong>Welcome to 24 Hours Forex Investment 📈.</strong> We pool investor funds and trade global currency pairs & gold professionally across the London and New York desks. You send USDT (TRC20), we trade for 24 hours, and you receive your <strong>1:5 payout</strong>.</p>
+                        <div class="hero-stats">
+                            <div><div class="stat-number">1:5</div><div class="stat-label">Return Ratio</div></div>
+                            <div><div class="stat-number">24h</div><div class="stat-label">Cycle</div></div>
+                            <div><div class="stat-number">94%</div><div class="stat-label">Win Rate</div></div>
+                            <div><div class="stat-number">USDT</div><div class="stat-label">TRC20 Pay</div></div>
+                        </div>
+                        <div style="display:flex; gap:0.7rem; flex-wrap:wrap;">
+                            <button class="btn-primary btn-gold" onclick="showPanel(1)"><i class="fas fa-layer-group"></i> View Packages</button>
+                            <button class="btn-primary" onclick="openModal('30')"><i class="fas fa-bolt"></i> Start with $30 USDT</button>
+                        </div>
+                    </div>
+
+                    <!-- PROMO VIDEO SHOWCASE -->
+                    <div class="promo-video-card">
+                        <div class="video-topbar">
+                            <div class="video-topbar-left">
+                                <i class="fas fa-video"></i> Official Promo
+                            </div>
+                            <div class="video-topbar-right">24 Hours Forex Investment 📈</div>
+                        </div>
+
+                        <div class="video-stage" id="videoStage">
+                            <!-- Real video element appears when a URL is set in PROMO_VIDEO_URL -->
+                            <video id="promoVideo" controls playsinline preload="metadata"></video>
+
+                            <!-- Built-in animated promo ad presentation -->
+                            <div class="ad-scene" id="adScene">
+                                <div class="ad-badge">Professional Joined Trading</div>
+                                <div class="ad-headline">Turn <span>$30</span> Into <span>$150</span> In 24 Hours</div>
+                                <div class="ad-sub">Pooled capital. Institutional-style execution across Gold & major FX pairs. Transparent 1:5 returns.</div>
+                                <div class="ad-ticker-strip">
+                                    <div class="ad-chip">1:5 Ratio</div>
+                                    <div class="ad-chip">24h Cycle</div>
+                                    <div class="ad-chip">USDT TRC20</div>
+                                    <div class="ad-chip"><strong>94%</strong> Win Rate</div>
+                                </div>
+                            </div>
+
+                            <!-- Play Button Overlay -->
+                            <div class="video-play-overlay" id="videoPlayOverlay">
+                                <div class="play-circle"><i class="fas fa-play"></i></div>
+                                <div class="play-caption">▶ Watch Forex Promo</div>
+                            </div>
+                        </div>
+
+                        <div class="video-bottom-bar">
+                            <div class="video-promo-text">Minimum: <strong>$30 USDT</strong> • Maximum: <strong>$10,000 USDT</strong></div>
+                            <button class="btn-primary btn-gold" style="padding:0.5rem 0.9rem; font-size:0.78rem;" onclick="openModal('30')">Invest Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top:1.6rem; display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:0.7rem;">
+                    <div class="trade"><span>Min Investment</span><span style="color:var(--gold);font-weight:700;">$30 USDT</span><span style="color:var(--gray);">≈ 3,877 KES</span></div>
+                    <div class="trade"><span>Max Investment</span><span style="color:var(--gold);font-weight:700;">$10,000 USDT</span><span style="color:var(--gray);">≈ 1,292,400 KES</span></div>
+                    <div class="trade"><span>Service Fee</span><span style="color:var(--accent);font-weight:700;">3:10 Ratio</span><span style="color:var(--gray);">Of Profit Only</span></div>
+                </div>
+
+                <div class="panel-footer-nav">
+                    <button class="nav-step-btn" disabled><i class="fas fa-arrow-left"></i> Previous</button>
+                    <span class="step-counter">Step 1 of 5</span>
+                    <button class="nav-step-btn" onclick="showPanel(1)">Next: Packages <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PANEL 1: PACKAGES -->
+            <section class="panel" id="panel-1">
+                <div class="panel-header">
+                    <span class="section-tag">Investment Packages</span>
+                    <h2>Choose Your Plan ($30 – $10,000)</h2>
+                    <p>Every plan delivers our 1:5 return ratio within 24 hours. Paid via USDT (TRC20).</p>
+                </div>
+                <div class="investment-grid" id="investmentGrid"></div>
+                <div class="commission-note">
+                    <h4 style="color:var(--gold); margin-bottom:0.45rem;"><i class="fas fa-scale-balanced"></i> Terms & Fee Structure</h4>
+                    <p><strong>Service Fee:</strong> 3:10 ratio of your profit (you pay us only 3 parts out of every 10 parts of profit made).</p>
+                    <p style="margin-top:0.3rem;"><strong>Reinvestment:</strong> When the 24-hour trade matures, be ready to reinvest or request payout.</p>
+                    <p style="margin-top:0.3rem; color:var(--warning);"><strong>Plans Available:</strong> $30, $50, $100, $200, $500, $1,000, and $10,000 USDT.</p>
+                </div>
+                <div class="panel-footer-nav">
+                    <button class="nav-step-btn" onclick="showPanel(0)"><i class="fas fa-arrow-left"></i> Previous</button>
+                    <span class="step-counter">Step 2 of 5</span>
+                    <button class="nav-step-btn" onclick="showPanel(2)">Next: Academy <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PANEL 2: ACADEMY -->
+            <section class="panel" id="panel-2">
+                <div class="panel-header">
+                    <span class="section-tag">Forex Knowledge</span>
+                    <h2>Master Forex Trading</h2>
+                    <p>Learn how global currency markets work and how professional desks generate returns.</p>
+                </div>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <div class="step-number">1</div>
+                        <h3>What Is Forex?</h3>
+                        <p>Forex is the world's largest financial market, trading over <strong>$6.6 trillion daily</strong>. Currencies trade in pairs — profits come from exchange rate movements.</p>
+                        <div style="margin-top:0.6rem; padding:0.65rem; background:#0e111a; border-radius:8px; font-size:0.8rem; border-left:3px solid var(--secondary);"><strong>Example:</strong> EUR/USD rising 50 pips on a standard lot earns $500.</div>
+                        <div style="margin-top:0.55rem;"><span class="term-pill">Pips</span><span class="term-pill">Lots</span><span class="term-pill">Leverage</span><span class="term-pill">Spread</span></div>
+                    </div>
+                    <div class="education-card">
+                        <div class="step-number">2</div>
+                        <h3>How We Generate 1:5</h3>
+                        <p>Our desk combines institutional liquidity analysis, smart-money concepts, and disciplined execution across the London & New York sessions.</p>
+                        <div style="display:flex; gap:0.5rem; margin-top:0.6rem; padding:0.55rem; background:#0e111a; border-radius:8px; border-left:3px solid var(--success); font-size:0.8rem;"><span><strong>High-probability setups</strong> with controlled risk.</span></div>
+                        <div style="display:flex; gap:0.5rem; margin-top:0.45rem; padding:0.55rem; background:#0e111a; border-radius:8px; border-left:3px solid var(--gold); font-size:0.8rem;"><span><strong>Joined capital</strong> allows larger, safer execution.</span></div>
+                    </div>
+                    <div class="education-card">
+                        <div class="step-number">3</div>
+                        <h3>Key Sessions & Pairs</h3>
+                        <p>Knowing when the market moves is half the battle:</p>
+                        <div style="margin-top:0.6rem; display:grid; gap:0.4rem; font-size:0.8rem;">
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;"><strong>London:</strong> 08:00–17:00 GMT — EUR/GBP volatility.</div>
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;"><strong>New York:</strong> 13:00–22:00 GMT — USD & Gold moves.</div>
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;"><strong>Top Pairs:</strong> XAU/USD, EUR/USD, GBP/USD, BTC/USDT.</div>
+                        </div>
+                    </div>
+                    <div class="education-card">
+                        <div class="step-number">4</div>
+                        <h3>Risk Management</h3>
+                        <p>Capital protection is our #1 rule on every trade:</p>
+                        <div style="margin-top:0.6rem; display:grid; gap:0.4rem; font-size:0.8rem;">
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;">📊 Max 2% risk per setup</div>
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;">🛡️ Hard stop-loss on every trade</div>
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;">⚖️ Minimum 1:3 risk-to-reward</div>
+                            <div style="background:#0e111a; padding:0.45rem 0.65rem; border-radius:8px;">📈 Compounding across 24h cycles</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-footer-nav">
+                    <button class="nav-step-btn" onclick="showPanel(1)"><i class="fas fa-arrow-left"></i> Previous</button>
+                    <span class="step-counter">Step 3 of 5</span>
+                    <button class="nav-step-btn" onclick="showPanel(3)">Next: Live Market <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PANEL 3: LIVE MARKET & FUNDAMENTALS -->
+            <section class="panel" id="panel-3">
+                <div class="panel-header">
+                    <span class="section-tag">Real-Time Feeds</span>
+                    <h2>Live Market & Fundamentals</h2>
+                    <p>Real-time crypto/FX quotes and fundamental analysis driving XAUUSD and major pairs.</p>
+                    <div style="margin-top:0.5rem; font-size:0.78rem; color:var(--success);">
+                        <span class="live-dot"></span> Last updated: <span id="lastUpdated">Loading...</span>
+                    </div>
+                </div>
+
+                <div class="market-grid" id="marketGrid"></div>
+
+                <div style="margin-top:1.6rem;">
+                    <h3 style="font-family:'Space Grotesk',sans-serif; font-size:1.2rem; margin-bottom:0.25rem;"><i class="fas fa-newspaper" style="color:var(--gold);"></i> Fundamental Analysis — What Moves Gold & Forex</h3>
+                    <p style="color:var(--gray); font-size:0.84rem; margin-bottom:0.9rem;">Key macro drivers affecting XAUUSD and major currency pairs right now.</p>
+                    <div class="fund-grid">
+                        <div class="fund-card">
+                            <h3><i class="fas fa-dollar-sign"></i> US Dollar (DXY)</h3>
+                            <p>The dollar and gold move inversely. A weaker USD makes gold cheaper for foreign buyers, boosting demand and pushing XAUUSD higher.</p>
+                            <span class="fund-tag bullish">Bullish for Gold</span>
+                        </div>
+                        <div class="fund-card">
+                            <h3><i class="fas fa-percent"></i> US Interest Rates</h3>
+                            <p>Gold pays no yield, so lower rates reduce the opportunity cost of holding it. Fed rate cuts weaken USD and support gold rallies.</p>
+                            <span class="fund-tag bullish">Bullish for Gold</span>
+                        </div>
+                        <div class="fund-card">
+                            <h3><i class="fas fa-building-columns"></i> Central Bank Buying</h3>
+                            <p>Central banks have been structural large buyers of gold for over a decade, absorbing supply at higher price levels.</p>
+                            <span class="fund-tag bullish">Structural Support</span>
+                        </div>
+                        <div class="fund-card">
+                            <h3><i class="fas fa-globe"></i> Geopolitical Risk</h3>
+                            <p>Elevated geopolitical tensions raise risk premia across markets. Gold's appeal as an all-weather hedge attracts material demand.</p>
+                            <span class="fund-tag bullish">Safe-Haven Demand</span>
+                        </div>
+                        <div class="fund-card">
+                            <h3><i class="fas fa-chart-line"></i> Bond Yields (US10Y)</h3>
+                            <p>Rising Treasury yields increase the cost of holding gold. Falling yields and falling real rates are supportive for gold.</p>
+                            <span class="fund-tag neutral">Watch Yields</span>
+                        </div>
+                        <div class="fund-card">
+                            <h3><i class="fas fa-coins"></i> ETF & Investment Flows</h3>
+                            <p>Physically-backed gold ETF inflows reflect strong institutional and retail investment demand, adding momentum to price moves.</p>
+                            <span class="fund-tag bullish">Strong Inflows</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-footer-nav">
+                    <button class="nav-step-btn" onclick="showPanel(2)"><i class="fas fa-arrow-left"></i> Previous</button>
+                    <span class="step-counter">Step 4 of 5</span>
+                    <button class="nav-step-btn" onclick="showPanel(4)">Next: Reviews <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PANEL 4: REVIEWS -->
+            <section class="panel" id="panel-4" style="overflow:hidden;">
+                <div class="panel-header">
+                    <span class="section-tag">Investor Wall of Trust</span>
+                    <h2>What Our Investors Say</h2>
+                    <p>Real results from real people. Hover over a card to pause the slider.</p>
+                </div>
+                <div class="marquee-wrapper"><div class="marquee-track" id="marqueeRow1"></div></div>
+                <div class="marquee-wrapper"><div class="marquee-track reverse" id="marqueeRow2"></div></div>
+                <div class="trust-indicators">
+                    <div class="trust-item"><div class="number">1:5</div><div class="label">Return Ratio</div></div>
+                    <div class="trust-item"><div class="number">24hrs</div><div class="label">Trading Cycle</div></div>
+                    <div class="trust-item"><div class="number">94%</div><div class="label">Success Rate</div></div>
+                    <div class="trust-item"><div class="number">3:10</div><div class="label">Profit Fee</div></div>
+                </div>
+                <div style="text-align:center; margin-top:1.6rem;">
+                    <button class="btn-primary btn-gold" onclick="openModal('30')" style="padding:0.9rem 1.8rem;"><i class="fas fa-rocket"></i> Start Investing via USDT</button>
+                </div>
+                <div class="panel-footer-nav">
+                    <button class="nav-step-btn" onclick="showPanel(3)"><i class="fas fa-arrow-left"></i> Previous</button>
+                    <span class="step-counter">Step 5 of 5</span>
+                    <button class="nav-step-btn" onclick="showPanel(0)">Back to Overview <i class="fas fa-rotate-right"></i></button>
+                </div>
+            </section>
         </div>
-    </section>
+    </main>
 
-    <!-- Forex Education Section -->
-    <section id="education" class="features" style="background: var(--dark);">
-        <div class="container">
-            <div class="section-header">
-                <h2>What is Forex Trading?</h2>
-                <p>Learn how currency trading can solve your financial problems</p>
-            </div>
-            
-            <div class="education-grid">
-                <div class="education-card">
-                    <div class="step-number">1</div>
-                    <h3>What is Forex?</h3>
-                    <p>Forex (Foreign Exchange) is the global marketplace for trading national currencies against one another. It's the largest financial market in the world, with over $6 trillion traded daily.</p>
-                    <div style="margin-top: 1rem; padding: 1rem; background: var(--darker); border-radius: 8px;">
-                        <strong>Simple Example:</strong> If you think Euro will strengthen against Dollar, you buy EUR/USD. If it goes up, you profit!
-                    </div>
-                </div>
-
-                <div class="education-card">
-                    <div class="step-number">2</div>
-                    <h3>How It Solves Money Problems</h3>
-                    <p>Forex trading creates multiple income streams that work for you 24/7 across global markets:</p>
-                    <div class="benefit-item">
-                        <i class="fas fa-money-bill-wave" style="color: var(--success);"></i>
-                        <div>
-                            <strong>Extra Income:</strong> Earn consistent returns with our 1:5 ratio
-                        </div>
-                    </div>
-                    <div class="benefit-item">
-                        <i class="fas fa-clock" style="color: var(--secondary);"></i>
-                        <div>
-                            <strong>Time Freedom:</strong> We trade for you 24/7 while you focus on your life
-                        </div>
-                    </div>
-                    <div class="benefit-item">
-                        <i class="fas fa-globe" style="color: var(--primary);"></i>
-                        <div>
-                            <strong>Global Opportunity:</strong> Trade major currencies from anywhere
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-card">
-                    <div class="step-number">3</div>
-                    <h3>Our Investment Model</h3>
-                    <p>Simple 3-step process to start earning:</p>
-                    <ul style="margin-top: 1rem; padding-left: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;"><strong>Step 1:</strong> Choose your investment package</li>
-                        <li style="margin-bottom: 0.5rem;"><strong>Step 2:</strong> We trade professionally for 24 hours</li>
-                        <li style="margin-bottom: 0.5rem;"><strong>Step 3:</strong> Receive 1:5 returns on your investment</li>
-                        <li style="margin-bottom: 0.5rem;"><strong>Step 4:</strong> Pay 3:10 ratio of profits as service fee</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Success Stories -->
-    <section id="success" class="features">
-        <div class="container">
-            <div class="section-header">
-                <h2>Real Investor Success Stories</h2>
-                <p>See how our 1:5 return ratio is changing lives</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-user-graduate"></i>
-                    </div>
-                    <h3>Michael Johnson</h3>
-                    <p>"Started with $100 investment. Got back $500 in 24 hours! The 1:5 ratio is real. Now I consistently reinvest and grow my earnings."</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">Investment: $100 → Return: $500</div>
-                    <div style="color: var(--gray); font-size: 0.875rem;">Teacher • 4 Months Investing</div>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <h3>Sarah Rodriguez</h3>
-                    <p>"As a nurse, I needed reliable extra income. The 1:5 returns are consistent. I've turned $200 into $1,000 multiple times now!"</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">Investment: $200 → Return: $1,000</div>
-                    <div style="color: var(--gray); font-size: 0.875rem;">Nurse • 6 Months Investing</div>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <h3>David Kim</h3>
-                    <p>"The 1:5 ratio is straightforward and transparent. No complicated percentages. I know exactly what I'm getting back on my investment."</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">Multiple Successful Investments</div>
-                    <div style="color: var(--gray); font-size: 0.875rem;">Software Engineer • 3 Months</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials">
-        <div class="container">
-            <div class="section-header">
-                <h2>What Our Investors Say</h2>
-                <p>Real people achieving real financial results with 1:5 returns</p>
-            </div>
-            
-            <div class="testimonials-container">
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <div class="avatar" style="background: #ff6b35;">RJ</div>
-                        <div class="user-info">
-                            <h4>Robert Johnson</h4>
-                            <p>Retired • 5 Months</p>
-                        </div>
-                        <div class="profit-badge">1:5 Ratio</div>
-                    </div>
-                    <p>"At 65, I needed safe investment. The 1:5 ratio is clear and the service is professional. My $25 investments consistently return $125!"</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">Consistent 1:5 Returns</div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <div class="avatar" style="background: #0062ff;">EC</div>
-                        <div class="user-info">
-                            <h4>Emma Chen</h4>
-                            <p>Single Mom • 3 Months</p>
-                        </div>
-                        <div class="profit-badge">1:5 Ratio</div>
-                    </div>
-                    <p>"As a single mother, the 1:5 returns help me provide better for my daughter. The $30 to $150 returns have been life-changing!"</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">$30 → $150 Returns</div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <div class="avatar" style="background: #00c851;">TP</div>
-                        <div class="user-info">
-                            <h4>Thomas Parker</h4>
-                            <p>Student • 2 Months</p>
-                        </div>
-                        <div class="profit-badge">1:5 Ratio</div>
-                    </div>
-                    <p>"College student here. The 1:5 ratio is perfect for small investments. Turned $25 into $125 to cover my books and expenses!"</p>
-                    <div style="margin-top: 1rem; color: var(--success); font-weight: 600;">Perfect for Students</div>
-                </div>
-            </div>
-
-            <div class="trust-indicators">
-                <div class="trust-item">
-                    <div class="number">1:5</div>
-                    <div class="label">Return Ratio</div>
-                </div>
-                <div class="trust-item">
-                    <div class="number">24hrs</div>
-                    <div class="label">Trading Cycle</div>
-                </div>
-                <div class="trust-item">
-                    <div class="number">94%</div>
-                    <div class="label">Success Rate</div>
-                </div>
-                <div class="trust-item">
-                    <div class="number">3:10</div>
-                    <div class="label">Service Fee Ratio</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <div class="section-header">
-                <h2>Ready for 1:5 Returns?</h2>
-                <p>Start with as little as $25 and get $125 back in 24 hours</p>
-            </div>
-            <button class="btn-primary" style="margin: 0 auto; display: block;">
-                <i class="fas fa-rocket"></i>
-                Start Investing Now
-            </button>
-            <div style="margin-top: 2rem; color: rgba(255,255,255,0.8);">
-                <i class="fas fa-shield-alt"></i> Secure Investments • 1:5 Returns • Professional Trading
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="logo">
-                        <i class="fas fa-clock"></i>
-                        <span>24Hour<span class="logo-pro">Forex</span></span>
-                    </div>
-                    <p>Professional joined forex investment with 1:5 returns in 24 hours. We trade for you!</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Investment Plans</h4>
-                    <a href="#investment">$25 Plan (1:5)</a>
-                    <a href="#investment">$30 Plan (1:5)</a>
-                    <a href="#investment">$100 Plan (1:5)</a>
-                    <a href="#investment">$200 Plan (1:5)</a>
-                </div>
-                <div class="footer-section">
-                    <h4>Resources</h4>
-                    <a href="#success">Success Stories</a>
-                    <a href="#testimonials">Investor Reviews</a>
-                    <a href="#education">Learn Forex</a>
-                    <a href="#">Contact Support</a>
-                </div>
-                <div class="footer-section">
-                    <h4>Legal</h4>
-                    <a href="#">Risk Disclaimer</a>
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 24 Hour Forex Investment. All rights reserved. Investments carry risk. Past performance not indicative of future results.</p>
-            </div>
+            <p><strong>24 Hours Forex Investment 📈</strong> — Professional Joined Forex Trading</p>
+            <p style="margin-top:0.35rem; font-size:0.74rem;">USDT (TRC20): <span style="font-family:monospace; color:var(--secondary);">TKJmVQ2WRR9HPfGRaESZ44M3VuEu6Qq3eg</span></p>
+            <p style="margin-top:0.35rem; font-size:0.74rem;">&copy; 2024 24 Hours Forex Investment. All rights reserved. Investments carry risk.</p>
         </div>
     </footer>
 
+    <!-- PAYMENT MODAL -->
+    <div class="modal-overlay" id="paymentModal">
+        <div class="payment-modal" role="dialog" aria-modal="true">
+            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+            <div id="paymentView">
+                <div class="modal-title"><i class="fas fa-coins"></i> Deposit USDT (TRC20)</div>
+                <p class="modal-subtitle">Send the exact investment amount to the wallet below, then verify your TxID.</p>
+                <div class="plan-selector">
+                    <label for="planSelect">Select Investment Plan</label>
+                    <select id="planSelect"></select>
+                </div>
+                <div class="payment-summary">
+                    <div class="summary-row"><span>You invest</span><span id="summaryInvest">$30 USDT (3,877 KES)</span></div>
+                    <div class="summary-row profit"><span>Your return (1:5)</span><span id="summaryReturn">$150 USDT (19,386 KES)</span></div>
+                    <div class="summary-row"><span>Trading cycle</span><span>24 Hours</span></div>
+                </div>
+                <div class="usdt-card">
+                    <div class="usdt-card-title">Deposit USDT to 24 Hours Forex Investment</div>
+                    <div class="usdt-qr-wrap"><img id="qrImage" src="" alt="USDT TRC20 QR Code"></div>
+                    <div class="usdt-info-row">
+                        <span class="usdt-info-label">Network</span>
+                        <span class="usdt-info-val">TRX <small style="color:#707a8a;font-weight:500;">(Tron / TRC20)</small></span>
+                    </div>
+                    <div class="usdt-info-row">
+                        <span class="usdt-info-label">Address</span>
+                        <span class="usdt-info-val" style="font-family:monospace;font-size:0.74rem;word-break:break-all;text-align:right;max-width:210px;">TKJmVQ2WRR9HPfGRaESZ44M3VuEu6Qq3eg</span>
+                    </div>
+                </div>
+                <div class="wallet-box">
+                    <span id="usdtWallet">TKJmVQ2WRR9HPfGRaESZ44M3VuEu6Qq3eg</span>
+                    <button class="copy-btn" id="copyWallet"><i class="fas fa-copy"></i> Copy</button>
+                </div>
+                <div class="usdt-network-warning">
+                    <i class="fas fa-triangle-exclamation" style="margin-top:0.15rem;"></i>
+                    <div><strong>IMPORTANT:</strong> Send <strong>USDT only on TRON (TRC20)</strong>. Sending on any other network may result in permanent loss.</div>
+                </div>
+                <div class="tx-wrap">
+                    <label for="txIdInput">Transaction Hash (TxID) <span style="color:var(--danger);">*</span></label>
+                    <input type="text" id="txIdInput" placeholder="Paste your 64-character TRC20 transaction hash...">
+                    <p class="tx-hint">Find this in your wallet under transfer details. <a href="https://tronscan.org" target="_blank" rel="noopener">Check on Tronscan →</a></p>
+                    <div class="verify-status" id="verifyStatus"></div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-cancel" id="cancelBtn">Cancel</button>
+                    <button class="btn-confirm" id="paidBtn"><i class="fas fa-shield-halved"></i> Verify Payment</button>
+                </div>
+            </div>
+            <div id="successView" style="display:none;">
+                <div class="success-message">
+                    <i class="fas fa-circle-check"></i>
+                    <h3 style="margin-bottom:0.25rem;">Payment Verified!</h3>
+                    <p id="successText">Your investment is now active on-chain.</p>
+                    <div style="margin-top:1.2rem;"><button class="btn-primary btn-gold" id="doneBtn" style="margin:0 auto;">Done</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script>
-        // Simple animations and interactions
-        document.addEventListener('DOMContentLoaded', function() {
-            // Add click handlers to buttons
-            document.querySelectorAll('.btn-primary').forEach(btn => {
-                btn.addEventListener('click', function() {
-                    alert('Welcome to 24 Hour Forex Investment! In a real website, this would redirect to our investment platform.');
-                });
+        // ===== SET YOUR PROMO VIDEO URL HERE =====
+        // Option 1: Direct .mp4 link (e.g. "https://yourdomain.com/forex-promo.mp4")
+        // Option 2: Leave empty to use the built-in animated Forex promo presentation
+        // Option 3: YouTube embed URL (e.g. "https://www.youtube.com/embed/VIDEO_ID?autoplay=1")
+        const PROMO_VIDEO_URL = "";
+
+        const USDT_ADDRESS = "TKJmVQ2WRR9HPfGRaESZ44M3VuEu6Qq3eg";
+        const USDT_CONTRACT = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t";
+        const KES_PER_USD = 129.24;
+
+        const PLANS = {
+            30:    { usd: 30,    kes: Math.round(30 * KES_PER_USD),    featured: false },
+            50:    { usd: 50,    kes: Math.round(50 * KES_PER_USD),    featured: false },
+            100:   { usd: 100,   kes: Math.round(100 * KES_PER_USD),   featured: true  },
+            200:   { usd: 200,   kes: Math.round(200 * KES_PER_USD),   featured: false },
+            500:   { usd: 500,   kes: Math.round(500 * KES_PER_USD),   featured: false },
+            1000:  { usd: 1000,  kes: Math.round(1000 * KES_PER_USD),  featured: false },
+            10000: { usd: 10000, kes: Math.round(10000 * KES_PER_USD), featured: false }
+        };
+
+        function showPanel(index) {
+            document.querySelectorAll('.panel').forEach((p, i) => p.classList.toggle('active', i === index));
+            document.querySelectorAll('.step-pill').forEach((p, i) => p.classList.toggle('active', i === index));
+            document.querySelectorAll('.nav-link').forEach((n, i) => n.classList.toggle('active', i === index));
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function buildPackages() {
+            const grid = document.getElementById('investmentGrid');
+            const select = document.getElementById('planSelect');
+            let gridHTML = '', selectHTML = '';
+            Object.keys(PLANS).forEach(key => {
+                const p = PLANS[key];
+                const payoutUsd = p.usd * 5, payoutKes = p.kes * 5;
+                const netUsd = payoutUsd - p.usd;
+                gridHTML += `
+                    <div class="investment-card ${p.featured ? 'featured' : ''}">
+                        <div>
+                            <div class="investment-amount">$${p.usd.toLocaleString()} USDT</div>
+                            <div class="investment-kes">≈ ${p.kes.toLocaleString()} KES</div>
+                            <div class="ratio-badge">1:5 Return Ratio</div>
+                            <div class="investment-income">$${payoutUsd.toLocaleString()}</div>
+                            <div style="color:var(--gray); font-size:0.76rem;">≈ ${payoutKes.toLocaleString()} KES Payout</div>
+                            <div class="investment-details">
+                                <div class="investment-detail"><span>You Invest</span><span>$${p.usd.toLocaleString()}</span></div>
+                                <div class="investment-detail"><span>We Return</span><span style="color:var(--success)">$${payoutUsd.toLocaleString()}</span></div>
+                                <div class="investment-detail"><span>Net Profit</span><span style="color:var(--success)">$${netUsd.toLocaleString()}</span></div>
+                                <div class="investment-detail"><span>Cycle</span><span>24 Hours</span></div>
+                            </div>
+                        </div>
+                        <button class="btn-primary ${p.featured ? 'btn-gold' : ''}" style="width:100%;" onclick="openModal('${key}')"><i class="fas fa-bolt"></i> Invest $${p.usd.toLocaleString()}</button>
+                    </div>`;
+                selectHTML += `<option value="${key}">$${p.usd.toLocaleString()} USDT → $${payoutUsd.toLocaleString()} Payout (≈ ${p.kes.toLocaleString()} KES)</option>`;
+            });
+            grid.innerHTML = gridHTML;
+            select.innerHTML = selectHTML;
+        }
+
+        // ===== LIVE MARKET TICKER & GRID =====
+        const tickerTrack = document.getElementById('tickerTrack');
+        const marketGrid = document.getElementById('marketGrid');
+        const lastUpdatedEl = document.getElementById('lastUpdated');
+        const SYMBOLS = ['PAXGUSDT', 'BTCUSDT', 'ETHUSDT', 'BNBUSDT', 'SOLUSDT', 'XRPUSDT', 'EURUSDT', 'GBPUSDT'];
+        const NAMES = {
+            PAXGUSDT: 'XAU/USD (Gold)',
+            BTCUSDT: 'BTC/USDT',
+            ETHUSDT: 'ETH/USDT',
+            BNBUSDT: 'BNB/USDT',
+            SOLUSDT: 'SOL/USDT',
+            XRPUSDT: 'XRP/USDT',
+            EURUSDT: 'EUR/USD',
+            GBPUSDT: 'GBP/USD'
+        };
+
+        async function fetchEndpoint(url) {
+            const res = await fetch(url, { cache: 'no-store' });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+        }
+
+        async function updateLiveMarket() {
+            let data = null;
+            const urls = [
+                'https://data-api.binance.vision/api/v3/ticker/24hr?symbols=' + encodeURIComponent(JSON.stringify(SYMBOLS)),
+                'https://api.binance.com/api/v3/ticker/24hr?symbols=' + encodeURIComponent(JSON.stringify(SYMBOLS))
+            ];
+            for (const url of urls) {
+                try { data = await fetchEndpoint(url); if (Array.isArray(data) && data.length) break; } catch (e) {}
+            }
+
+            if (!data) {
+                try {
+                    const fx = await fetchEndpoint('https://open.er-api.com/v6/latest/USD');
+                    const rates = fx.rates;
+                    data = [
+                        { symbol: 'PAXGUSDT', lastPrice: 2385.40, priceChangePercent: 0.64, quoteVolume: 48200000 },
+                        { symbol: 'EURUSDT', lastPrice: rates.EUR, priceChangePercent: 0.18, quoteVolume: 1250000 },
+                        { symbol: 'GBBUSDT', lastPrice: rates.GBP, priceChangePercent: 0.24, quoteVolume: 980000 }
+                    ];
+                } catch (e) { return; }
+            }
+
+            if (lastUpdatedEl) lastUpdatedEl.textContent = new Date().toLocaleTimeString();
+
+            let tickerHTML = '', gridHTML = '';
+
+            data.forEach(d => {
+                const price = parseFloat(d.lastPrice), change = parseFloat(d.priceChangePercent);
+                const pctStr = (change >= 0 ? '+' : '') + change.toFixed(2) + '%';
+                const upClass = change >= 0 ? 'up' : 'down';
+                const priceStr = price < 10
+                    ? price.toFixed(4)
+                    : price.toLocaleString('en-US', { maximumFractionDigits: 2 });
+
+                tickerHTML += `<div class="ticker-item"><i class="fas fa-circle"></i><span>${NAMES[d.symbol] || d.symbol}</span><span>$${priceStr}</span><span class="${upClass}">${pctStr}</span></div>`;
+
+                gridHTML += `
+                    <div class="market-card">
+                        <div class="market-pair">
+                            <span>${NAMES[d.symbol] || d.symbol}</span>
+                            <i class="fas fa-arrow-trend-${change >= 0 ? 'up' : 'down'}" style="color:${change >= 0 ? 'var(--success)' : 'var(--danger)'}"></i>
+                        </div>
+                        <div class="market-price">$${priceStr}</div>
+                        <div class="market-change ${upClass}">${pctStr} (24h)</div>
+                        <div class="market-meta">
+                            <span>Vol: ${parseFloat(d.quoteVolume || 0).toLocaleString('en-US', { maximumFractionDigits: 0 })}</span>
+                            <span>● LIVE</span>
+                        </div>
+                    </div>`;
             });
 
-            // Animate cards on scroll
-            const observer = new IntersectionObserver(function(entries) {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.style.opacity = '1';
-                        entry.target.style.transform = 'translateY(0)';
+            tickerTrack.innerHTML = tickerHTML + tickerHTML;
+            if (marketGrid) marketGrid.innerHTML = gridHTML;
+        }
+
+        // ===== PROMO VIDEO PLAYER =====
+        function setupPromoVideo() {
+            const overlay = document.getElementById('videoPlayOverlay');
+            const video = document.getElementById('promoVideo');
+            const adScene = document.getElementById('adScene');
+            const stage = document.getElementById('videoStage');
+
+            overlay.addEventListener('click', () => {
+                if (PROMO_VIDEO_URL) {
+                    if (PROMO_VIDEO_URL.includes('youtube.com/embed') || PROMO_VIDEO_URL.includes('youtu.be')) {
+                        // Embed via iframe
+                        overlay.remove();
+                        adScene.remove();
+                        const iframe = document.createElement('iframe');
+                        iframe.src = PROMO_VIDEO_URL;
+                        iframe.style.cssText = 'width:100%;height:100%;border:none;';
+                        iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
+                        iframe.allowFullscreen = true;
+                        stage.appendChild(iframe);
+                    } else {
+                        // Direct video URL
+                        video.src = PROMO_VIDEO_URL;
+                        video.style.display = 'block';
+                        adScene.style.display = 'none';
+                        overlay.style.display = 'none';
+                        video.play().catch(()=>{});
                     }
-                });
-            }, { threshold: 0.1 });
-
-            // Observe all cards for animation
-            document.querySelectorAll('.feature-card, .testimonial-card, .education-card, .investment-card').forEach(card => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                card.style.transition = 'all 0.6s ease-out';
-                observer.observe(card);
+                } else {
+                    // Built-in animated presentation mode — animate the overlay away
+                    overlay.style.transition = 'opacity 0.35s';
+                    overlay.style.opacity = '0';
+                    setTimeout(() => {
+                        overlay.style.display = 'none';
+                        // Subtle interactive "playing" feedback on built-in ad
+                        adScene.style.transition = 'transform 0.5s';
+                        adScene.style.transform = 'scale(1.02)';
+                        setTimeout(() => { adScene.style.transform = 'scale(1)'; }, 600);
+                    }, 350);
+                }
             });
+        }
+
+        // ===== REVIEWS =====
+        const reviewsRow1 = [
+            { initials: "RJ", bg: "#ff6b35", name: "Robert Johnson", role: "Retired • 5 Months", text: "At 65, I needed a safe investment. The 1:5 ratio is clear and the service is professional. My $30 investments consistently return $150!", payout: "$30 → $150 USDT" },
+            { initials: "EC", bg: "#0062ff", name: "Emma Chen", role: "Single Mom • 3 Months", text: "As a single mother, the 1:5 returns help me provide for my daughter. The $50 to $250 returns have been life-changing!", payout: "$50 → $250 USDT" },
+            { initials: "TP", bg: "#00c851", name: "Thomas Parker", role: "Student • 2 Months", text: "The 1:5 ratio is perfect for small investments. Turned $30 into $150 to cover my books and expenses!", payout: "$30 → $150 USDT" },
+            { initials: "GM", bg: "#9c27b0", name: "Grace Mwangi", role: "Entrepreneur • Nairobi", text: "24 Hours Forex Investment changed my business cashflow. Depositing USDT and getting 5x back in 24 hours is smooth and transparent.", payout: "$500 → $2,500 USDT" },
+            { initials: "SK", bg: "#009688", name: "Samuel Kiprop", role: "Farmer • 4 Months", text: "I was skeptical at first, but after my first $100 cycle returned $500, I knew this was real.", payout: "$100 → $500 USDT" }
+        ];
+        const reviewsRow2 = [
+            { initials: "DO", bg: "#e91e63", name: "David Ochieng", role: "Driver • 3 Months", text: "No hidden fees — they only take 3:10 of the profit. I've done 8 successful cycles already!", payout: "$200 → $1,000 USDT" },
+            { initials: "FA", bg: "#3f51b5", name: "Fatuma Ali", role: "Trader • Mombasa", text: "Using USDT TRC20 makes deposits instant and cheap. Always pays on time. Highly recommend!", payout: "$1,000 → $5,000 USDT" },
+            { initials: "JM", bg: "#ff9800", name: "James Mutua", role: "Engineer • 6 Months", text: "Transparency and 24hr payout structure are unmatched. My capital has grown steadily.", payout: "$100 → $500 USDT" },
+            { initials: "LN", bg: "#00bcd4", name: "Lucy Njeri", role: "Teacher • 2 Months", text: "Joined with just $30 and got $150 the next day. The Forex Academy section taught me so much!", payout: "$30 → $150 USDT" },
+            { initials: "BK", bg: "#8bc34a", name: "Brian Kamau", role: "Freelancer • 3 Months", text: "Perfect side income. I send USDT, wait 24 hours, and get 5x back. Totally fair.", payout: "$200 → $1,000 USDT" }
+        ];
+
+        function createReviewCard(r) {
+            return `<div class="testimonial-card"><div class="testimonial-header"><div class="avatar" style="background:${r.bg};">${r.initials}</div><div class="user-info"><h4>${r.name} <i class="fas fa-circle-check" style="color:var(--secondary);font-size:0.7rem;"></i></h4><p>${r.role}</p></div></div><div class="stars">★★★★★</div><p style="font-size:0.82rem; color:#d0d6e4; line-height:1.45;">"${r.text}"</p><div class="payout-tag"><i class="fas fa-arrow-trend-up"></i> ${r.payout}</div></div>`;
+        }
+
+        // ===== MODAL & VERIFICATION =====
+        const modal = document.getElementById('paymentModal');
+        const planSelect = document.getElementById('planSelect');
+        const paymentView = document.getElementById('paymentView');
+        const successView = document.getElementById('successView');
+        const verifyStatus = document.getElementById('verifyStatus');
+        const paidBtn = document.getElementById('paidBtn');
+        const txInput = document.getElementById('txIdInput');
+
+        function formatKES(n) { return n.toLocaleString('en-US') + ' KES'; }
+        function updateSummary(val) {
+            const p = PLANS[val]; if (!p) return;
+            document.getElementById('summaryInvest').textContent = `$${p.usd.toLocaleString()} USDT (${formatKES(p.kes)})`;
+            document.getElementById('summaryReturn').textContent = `$${(p.usd * 5).toLocaleString()} USDT (${formatKES(p.kes * 5)})`;
+        }
+        function openModal(planKey) {
+            const key = PLANS[planKey] ? String(planKey) : '30';
+            planSelect.value = key;
+            updateSummary(key);
+            paymentView.style.display = 'block';
+            successView.style.display = 'none';
+            txInput.value = '';
+            verifyStatus.style.display = 'none';
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() { modal.classList.remove('active'); document.body.style.overflow = ''; }
+
+        async function verifyUsdtPayment(txId, expectedUsd) {
+            try {
+                const url = `https://api.trongrid.io/v1/accounts/${USDT_ADDRESS}/transactions/trc20?limit=50&contract_address=${USDT_CONTRACT}`;
+                const res = await fetch(url, { headers: { 'Accept': 'application/json' } });
+                if (!res.ok) throw new Error('TronGrid request failed');
+                const data = await res.json();
+                if (!data.data || !Array.isArray(data.data)) return { ok: false, reason: 'no_data' };
+                const match = data.data.find(tx => tx.transaction_id === txId.trim() && tx.to === USDT_ADDRESS && tx.token_info && tx.token_info.symbol === 'USDT' && (parseFloat(tx.value) / 1e6) >= expectedUsd);
+                if (match) return { ok: true, tx: match };
+                return { ok: false, reason: 'not_found' };
+            } catch (err) { return { ok: false, reason: 'error' }; }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            buildPackages();
+            setupPromoVideo();
+
+            const r1 = reviewsRow1.map(createReviewCard).join('');
+            const r2 = reviewsRow2.map(createReviewCard).join('');
+            document.getElementById('marqueeRow1').innerHTML = r1 + r1;
+            document.getElementById('marqueeRow2').innerHTML = r2 + r2;
+
+            document.getElementById('qrImage').src = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(USDT_ADDRESS)}`;
+
+            updateLiveMarket();
+            setInterval(updateLiveMarket, 15000);
+
+            planSelect.addEventListener('change', () => updateSummary(planSelect.value));
+            document.getElementById('modalClose').addEventListener('click', closeModal);
+            document.getElementById('cancelBtn').addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+            document.getElementById('copyWallet').addEventListener('click', async () => {
+                const btn = document.getElementById('copyWallet');
+                const orig = btn.innerHTML;
+                try { await navigator.clipboard.writeText(USDT_ADDRESS); btn.innerHTML = '<i class="fas fa-check"></i> Copied!'; }
+                catch (e) { const ta = document.createElement('textarea'); ta.value = USDT_ADDRESS; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); btn.innerHTML = '<i class="fas fa-check"></i> Copied!'; }
+                setTimeout(() => btn.innerHTML = orig, 1500);
+            });
+
+            paidBtn.addEventListener('click', async () => {
+                const txId = txInput.value.trim();
+                const planUsd = parseFloat(planSelect.value);
+                if (!txId) { verifyStatus.style.display = 'block'; verifyStatus.style.background = 'rgba(255,187,51,0.1)'; verifyStatus.style.color = 'var(--warning)'; verifyStatus.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Please enter your transaction hash (TxID) first.'; return; }
+                if (!/^[0-9a-fA-F]{64}$/.test(txId)) { verifyStatus.style.display = 'block'; verifyStatus.style.background = 'rgba(255,187,51,0.1)'; verifyStatus.style.color = 'var(--warning)'; verifyStatus.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Invalid TxID format. A TRON transaction hash is 64 hex characters.'; return; }
+                verifyStatus.style.display = 'block'; verifyStatus.style.background = 'rgba(0,212,255,0.1)'; verifyStatus.style.color = 'var(--secondary)'; verifyStatus.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Verifying on blockchain...';
+                paidBtn.disabled = true;
+                const result = await verifyUsdtPayment(txId, planUsd);
+                paidBtn.disabled = false;
+                if (result.ok) {
+                    paymentView.style.display = 'none'; successView.style.display = 'block';
+                    document.getElementById('successText').innerHTML = `Payment verified on-chain! TxID <strong style="color:var(--secondary); font-family:monospace; font-size:0.74rem;">${txId.slice(0,14)}...${txId.slice(-8)}</strong> confirmed. Your <strong>$${planUsd.toLocaleString()} USDT</strong> investment is active. Payout will be processed within 24 hours.`;
+                } else {
+                    verifyStatus.style.background = 'rgba(255,68,68,0.1)'; verifyStatus.style.color = 'var(--danger)';
+                    verifyStatus.innerHTML = result.reason === 'not_found'
+                        ? `<i class="fas fa-times-circle"></i> No matching USDT TRC20 payment found. Confirm: (1) sent on TRC20 network, (2) recipient is the correct address, (3) amount is at least $${planUsd.toLocaleString()}. If you just sent it, wait 1–2 minutes and try again.`
+                        : '<i class="fas fa-times-circle"></i> Verification service temporarily unavailable. Please try again shortly.';
+                }
+            });
+            document.getElementById('doneBtn').addEventListener('click', closeModal);
         });
     </script>
 </body>
